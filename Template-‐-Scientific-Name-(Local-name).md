@@ -11,7 +11,7 @@ Include information about the fruiting behavior (cycling time, frequency, time o
 Time to maturity
 Causes of death
 
-## Use by chimpanzees
+## Chimpanzee Uses
 Do the chimps eat it, and if so, which parts and when?
 nutritional value?
 hormonal influence? (e.g., high progesterone* (*double check) for _Vitex fischerii_)
