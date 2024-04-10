@@ -32,7 +32,7 @@ Guineensis is a monocotyledon. Mature palms have a single stem and can grow up t
 It is endemic to the tropical lowlands of West and Central Africa (Okwuagwu et al., 2011), stretching from the Atlantic coast (Guinea) in the west to Zanzibar and the island of Madagascar in the east and from the Sub-Sahara in the north (Senegal) to the south of Angola, bordering Namibia. 
 ## Photos 
 
-https://idtools.org/palm_id/images/Elaeis_guineensis.jpg
+[Seeds](https://idtools.org/palm_id/images/Elaeis_guineensis.jpg)
 
 ### works cited
 
