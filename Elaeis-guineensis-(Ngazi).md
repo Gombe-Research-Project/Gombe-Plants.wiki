@@ -16,10 +16,24 @@ The fruit can be up to 5 cm long and ovoid. Black or red in color. It is a peren
 The inflorescences are 25-30 cm long and branched into one order. Staminate and pistillate flowers appear on different inflorescences but on the same palm at different times (males usually first) and can range in color from cream to white. 
 
 ##  Phenology
+
 ## Habitat
+
+It is often found in open forests with moist, sandy soils that are poorly drained. It is also frequently found along the edges of rivers and streams. 
+
 ## Chimpanzee use 
+
+
 ## Human Use
-Different parts of the plant are used in traditional African medicine as a laxative and diuretic, a poison antidote, a cure for gonorrhea, menorrhagia, and bronchitis, to treat headaches and rheumatism, to promote wound healing, and to treat skin infections. 
+
+The boiled and pounded nuts yield palm nut butter, a thick red liquid popular in Ghana and Liberia for making palm butter soup, among other dishes.
+
+The plant also produces the heart of the palm, the soft portion of the apical bud eaten as a vegetable. Because the tree is single-stemmed and palm trees do not typically produce side branches, harvesting this bud causes the tree to die.
+
+Palm wine is commonly made in West Africa by tapping the unopened male inflorescences, or the stem just below the apex of felled oil palms, and fermenting their sap.
+Two types of oil are obtained from the plant. Palm oil is obtained from the fruit, whilst palm kernel oil is obtained from the seed
+
+The fruit husk is used to manufacture soaps for treating skin infections. In Nigeria, people use a root decoction to treat headaches. The pulverized roots are added to drinks to treat gonorrhea, menorrhagia, and bronchitis. The leaf extract and juice of young petioles are applied to fresh wounds. 
 
 ## Growing Habit
 
@@ -34,7 +48,7 @@ It is endemic to the tropical lowlands of West and Central Africa (Okwuagwu et a
 
 [Seeds](https://idtools.org/palm_id/images/Elaeis_guineensis.jpg)
 
-### works cited
+### Works Cited
 
 
 Okwuagwu, C., Ataga, C., Okoye, M., & Okolo, E. (2011). Germplasm collection of Highland Palms of Afikpo in eastern Nigeria. Bayero Journal of Pure and Applied Sciences, 4(1). https://doi.org/10.4314/bajopas.v4i1.25 
