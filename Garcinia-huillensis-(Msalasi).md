@@ -26,7 +26,7 @@ Medicinal use?
 tool use?
 
 ## Human Uses
-psychadelics?
+psychedelics?
 
 ## Known Distribution
 Is it found in a specific part of the park?
