@@ -44,6 +44,9 @@ Is it part of phenology transect data collection?
 Does it have a remote-sensing signature?
 
 ## Photos
+![2014-06-06 17 39 24 Budyankende fruit](https://github.com/Gombe-Research-Project/Gombe-Plants/assets/32907455/8c8971b6-0256-4bc7-b4b6-c54b19a4058b)
+![2014-06-06 17 40 09 Budyankende fruit and leaf A](https://github.com/Gombe-Research-Project/Gombe-Plants/assets/32907455/b68e66db-deaf-4c8d-84a6-5f990e7b8911)
+![budyankende leaves](https://github.com/Gombe-Research-Project/Gombe-Plants/assets/32907455/0dc6f979-221a-43c7-8a36-35511c3a449d)
 
 
 
